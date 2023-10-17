@@ -4,3 +4,4 @@
 - 2023-10-12: add CI workflow
 - 2023-10-13: configure hardhat network
 - 2023-10-17: update README with setup instructions
+- 2023-10-17: improve error handling in deploy script
