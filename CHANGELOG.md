@@ -6,3 +6,4 @@
 - 2023-10-17: update README with setup instructions
 - 2023-10-17: improve error handling in deploy script
 - 2023-10-19: add tests for the allowlist
+- 2023-10-22: update README with setup instructions
