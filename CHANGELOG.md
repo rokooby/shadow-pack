@@ -9,3 +9,4 @@
 - 2023-10-22: update README with setup instructions
 - 2023-10-22: bump dependency versions
 - 2023-10-28: update contract compiler
+- 2023-10-28: configure hardhat network
