@@ -11,3 +11,4 @@
 - 2023-10-28: update contract compiler
 - 2023-10-28: configure hardhat network
 - 2023-10-29: add .env.example
+- 2023-10-29: add collection config
