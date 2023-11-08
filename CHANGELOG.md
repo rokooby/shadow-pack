@@ -13,3 +13,4 @@
 - 2023-10-29: add .env.example
 - 2023-10-29: add collection config
 - 2023-11-07: add security notes
+- 2023-11-08: add CI workflow
