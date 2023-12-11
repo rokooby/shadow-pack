@@ -16,3 +16,4 @@
 - 2023-11-08: add CI workflow
 - 2023-11-11: add whitelist merkle verification
 - 2023-11-12: update license headers
+- 2023-12-11: fix royalty calculation
