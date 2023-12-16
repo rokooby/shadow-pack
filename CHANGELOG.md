@@ -19,3 +19,4 @@
 - 2023-12-11: fix royalty calculation
 - 2023-12-12: add CI workflow
 - 2023-12-12: add tests for the allowlist
+- 2023-12-16: add whitelist merkle verification
