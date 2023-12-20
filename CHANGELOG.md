@@ -21,3 +21,4 @@
 - 2023-12-12: add tests for the allowlist
 - 2023-12-16: add whitelist merkle verification
 - 2023-12-18: configure hardhat network
+- 2023-12-20: add collection config
