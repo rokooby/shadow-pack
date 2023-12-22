@@ -22,3 +22,4 @@
 - 2023-12-16: add whitelist merkle verification
 - 2023-12-18: configure hardhat network
 - 2023-12-20: add collection config
+- 2023-12-22: add frontend skeleton
