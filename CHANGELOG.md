@@ -23,3 +23,4 @@
 - 2023-12-18: configure hardhat network
 - 2023-12-20: add collection config
 - 2023-12-22: add frontend skeleton
+- 2023-12-22: add CI workflow
