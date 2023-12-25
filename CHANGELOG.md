@@ -25,3 +25,4 @@
 - 2023-12-22: add frontend skeleton
 - 2023-12-22: add CI workflow
 - 2023-12-23: add metadata generation script
+- 2023-12-25: document deployment steps
