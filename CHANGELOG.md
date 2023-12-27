@@ -29,3 +29,4 @@
 - 2023-12-25: update license headers
 - 2023-12-25: add security notes
 - 2023-12-27: optimize tokenURI loop
+- 2023-12-27: add security notes
