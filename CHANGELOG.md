@@ -31,3 +31,4 @@
 - 2023-12-27: optimize tokenURI loop
 - 2023-12-27: add security notes
 - 2024-01-01: bump dependency versions
+- 2024-01-01: fix nonce handling in mint
