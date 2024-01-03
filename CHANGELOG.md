@@ -32,3 +32,4 @@
 - 2023-12-27: add security notes
 - 2024-01-01: bump dependency versions
 - 2024-01-01: fix nonce handling in mint
+- 2024-01-03: update license headers
