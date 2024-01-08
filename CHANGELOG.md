@@ -41,3 +41,4 @@
 - 2024-01-06: fix royalty calculation
 - 2024-01-08: update README with setup instructions
 - 2024-01-08: bump dependency versions
+- 2024-01-08: add initial project scaffold
