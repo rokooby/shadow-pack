@@ -39,3 +39,4 @@
 - 2024-01-05: improve error handling in deploy script
 - 2024-01-05: fix nonce handling in mint
 - 2024-01-06: fix royalty calculation
+- 2024-01-08: update README with setup instructions
