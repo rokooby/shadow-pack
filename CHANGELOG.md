@@ -40,3 +40,4 @@
 - 2024-01-05: fix nonce handling in mint
 - 2024-01-06: fix royalty calculation
 - 2024-01-08: update README with setup instructions
+- 2024-01-08: bump dependency versions
