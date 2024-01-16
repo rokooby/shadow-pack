@@ -43,3 +43,4 @@
 - 2024-01-08: bump dependency versions
 - 2024-01-08: add initial project scaffold
 - 2024-01-14: add opensea metadata fields
+- 2024-01-16: add security notes
