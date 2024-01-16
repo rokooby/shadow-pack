@@ -45,3 +45,4 @@
 - 2024-01-14: add opensea metadata fields
 - 2024-01-16: add security notes
 - 2024-01-16: add collection config
+- 2024-01-16: style landing page
