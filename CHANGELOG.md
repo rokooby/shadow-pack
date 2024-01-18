@@ -46,3 +46,4 @@
 - 2024-01-16: add security notes
 - 2024-01-16: add collection config
 - 2024-01-16: style landing page
+- 2024-01-18: fix nonce handling in mint
