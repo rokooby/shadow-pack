@@ -50,3 +50,4 @@
 - 2024-01-18: add CI workflow
 - 2024-01-20: update license headers
 - 2024-01-20: clean up unused imports
+- 2024-01-20: fix nonce handling in mint
