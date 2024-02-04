@@ -52,3 +52,4 @@
 - 2024-01-20: clean up unused imports
 - 2024-01-20: fix nonce handling in mint
 - 2024-02-02: fix royalty calculation
+- 2024-02-04: add tests for the allowlist
