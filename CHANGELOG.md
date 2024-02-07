@@ -56,3 +56,4 @@
 - 2024-02-04: optimize tokenURI loop
 - 2024-02-05: reduce contract size
 - 2024-02-07: add metadata generation script
+- 2024-02-07: bump dependency versions
