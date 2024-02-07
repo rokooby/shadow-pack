@@ -55,3 +55,4 @@
 - 2024-02-04: add tests for the allowlist
 - 2024-02-04: optimize tokenURI loop
 - 2024-02-05: reduce contract size
+- 2024-02-07: add metadata generation script
