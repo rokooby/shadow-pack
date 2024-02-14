@@ -59,3 +59,4 @@
 - 2024-02-07: bump dependency versions
 - 2024-02-10: reduce contract size
 - 2024-02-11: optimize tokenURI loop
+- 2024-02-14: wire up wallet connect
